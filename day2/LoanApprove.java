@@ -21,6 +21,8 @@ public class LoanApprove {
             System.out.println("Loan Decision: Approved (Standard 11.5%)");
         } else
             System.out.println("Loan Decision: Manual Review");
+
+        sc.close();
     }
 
 }
