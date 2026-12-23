@@ -32,6 +32,7 @@ public class SpiralMetrix {
             bottom--;
         }
         System.out.println();
+        sc.close();
 
     }
 }
